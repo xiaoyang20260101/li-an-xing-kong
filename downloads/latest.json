@@ -1,0 +1,24 @@
+{
+  "channel": "pc-free-github-packages",
+  "game": "LiAnXingKong",
+  "notes": "Generate this file with tools/make_packages.py. Players download only packages whose sha256 differs from installed.json. Each GitHub Release asset must stay under 2 GiB.",
+  "packages": [
+    {
+      "file": "base.zip",
+      "name": "base",
+      "parts": [
+        {
+          "name": "base.zip",
+          "sha256": "REPLACE_WITH_PART_SHA256",
+          "sizeBytes": 0,
+          "url": "https://github.com/xiaoyang20260101/li-an-xing-kong/releases/download/v0.1.0/base.zip"
+        }
+      ],
+      "sha256": "REPLACE_WITH_PACKAGE_SHA256",
+      "sizeBytes": 0
+    }
+  ],
+  "releasePage": "https://github.com/xiaoyang20260101/li-an-xing-kong/releases/tag/v0.1.0",
+  "releasedAt": "2026-12-21T00:00:00+08:00",
+  "version": "0.1.0"
+}
