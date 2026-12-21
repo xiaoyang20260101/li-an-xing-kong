@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://darkstarrysky.pages.dev/sitemap.xml
