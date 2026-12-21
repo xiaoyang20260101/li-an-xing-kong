@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 上線後若 Cloudflare Pages 專案名稱不是 darkstarrysky，請把下方網址換成實際的 *.pages.dev 網址（小夜會處理）。 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://darkstarrysky.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+</urlset>
