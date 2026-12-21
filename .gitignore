@@ -1,0 +1,18 @@
+# 遊戲大檔與本機產物不要進官網 repo（PC 版走 GitHub Releases）
+release-out/
+*.part[0-9]*
+*.zip
+*.exe
+*.msi
+
+# 系統與編輯器雜檔
+.DS_Store
+Thumbs.db
+.vscode/
+
+
+
+
+
+
+
