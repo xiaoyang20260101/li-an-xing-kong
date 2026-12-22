@@ -233,9 +233,12 @@ footer { border-top: 1px solid var(--line); padding: 36px clamp(20px, 4vw, 58px)
   .world-card.large { grid-column: span 2; }
 }
 @media (max-width: 860px) {
+  html { scroll-padding-bottom: calc(116px + env(safe-area-inset-bottom)); }
   .main-nav { display: none; }
   .hero-grid, .section { width: calc(100% - 40px); }
-  .hero-grid { grid-template-columns: 1fr; padding-top: 118px; }
+  .hero-grid { grid-template-columns: 1fr; padding-top: 118px; padding-bottom: calc(132px + env(safe-area-inset-bottom)); }
+  .section { padding-bottom: calc(124px + env(safe-area-inset-bottom)); }
+  .character-panel { margin-bottom: calc(24px + env(safe-area-inset-bottom)); }
   .hero-panel { max-width: 560px; }
   .row-heading { display: block; }
   .row-heading > p { margin-top: 12px; }
@@ -249,20 +252,20 @@ footer { border-top: 1px solid var(--line); padding: 36px clamp(20px, 4vw, 58px)
     left: 12px;
     right: 12px;
     top: auto;
-    bottom: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom));
     transform: none;
     width: auto;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
   }
-  .side-rail a { padding: 9px 8px; text-align: center; border-radius: 14px; }
-  .side-rail span { font-size: 11px; }
-  .side-rail strong { font-size: 12px; }
-  .scroll-cue { bottom: 104px; }
-  footer { padding-bottom: 112px; }
+  .side-rail a { padding: 7px 6px; text-align: center; border-radius: 14px; }
+  .side-rail span { font-size: 10px; line-height: 1.25; }
+  .side-rail strong { font-size: 11px; line-height: 1.25; margin-top: 2px; }
+  .scroll-cue { bottom: calc(96px + env(safe-area-inset-bottom)); }
+  footer { padding-bottom: calc(124px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 560px) {
-  .section { width: calc(100% - 28px); padding: 72px 0; }
+  .section { width: calc(100% - 28px); padding: 72px 0 calc(124px + env(safe-area-inset-bottom)); }
   .hero-grid { width: calc(100% - 28px); }
   .quick-grid, .world-grid, .news-grid, .requirements ul { grid-template-columns: 1fr; }
   .world-card.large { grid-column: auto; }
